@@ -24,16 +24,17 @@
 
 ## 安装
 
-在 dsh-go App 的插件市场里搜 WorkBuddy，点安装就行；也可以用命令行：
+本插件**不上插件商店**，只能从 GitHub 或 npm 安装：
 
 ```sh
-dsh plugin --profile web add dsh-go-workbuddy
+# GitHub
+dsh plugin --profile web add https://github.com/zft1145/dsh-go-workbuddy-affiliated
+
+# npm
+dsh plugin --profile web add dsh-go-workbuddy-affiliated@2.1.0-affiliated.2
 ```
 
-**一个包带齐，不用另外装任何东西。** 上游 WorkBuddy 服务端、网页设置卡、手机原生面板、
-本地桥全部在这一个包里，`dependencies` 是空的，安装时不会从 npm 下载别的包。
-
-装完重启引擎，输入框上方就会出现 `WB` 胶囊。
+装完重启引擎。
 
 ## 登录
 

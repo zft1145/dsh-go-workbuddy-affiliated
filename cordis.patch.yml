@@ -1,0 +1,5 @@
+# WorkBuddy 附属版：基于 aploses/dsh-go-workbuddy 2.1.0
+# 独立 entry id / provider / 路由 / 端口 / 状态文件，可与原版共存。
+- insert:
+    - id: dsh-go-workbuddy-affiliated
+      name: dsh-go-workbuddy-affiliated

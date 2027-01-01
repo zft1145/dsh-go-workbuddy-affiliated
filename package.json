@@ -1,0 +1,114 @@
+{
+  "name": "dsh-go-workbuddy-affiliated",
+  "version": "2.1.0-affiliated.2",
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.5.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "WorkBuddy（附属版）",
+      "en": "WorkBuddy (Affiliated)"
+    },
+    "icon": "coin",
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "aff-login",
+          "label": {
+            "zh": "WB",
+            "en": "WB"
+          },
+          "icon": "account"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "aff-state",
+          "icon": "coin",
+          "panel": "aff-main"
+        }
+      ],
+      "panels": [
+        {
+          "id": "aff-main",
+          "title": {
+            "zh": "WorkBuddy 积分",
+            "en": "WB credits"
+          },
+          "icon": "coin",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        },
+        {
+          "id": "aff-accounts",
+          "title": {
+            "zh": "自动任务",
+            "en": "Automation"
+          },
+          "icon": "repeat",
+          "placement": [
+            "features"
+          ]
+        },
+        {
+          "id": "aff-models",
+          "title": {
+            "zh": "模型",
+            "en": "Models"
+          },
+          "icon": "model",
+          "placement": [
+            "features"
+          ]
+        }
+      ]
+    }
+  },
+  "description": "WorkBuddy 附属版：基于 aploses/dsh-go-workbuddy 2.1.0，修复原生面板切换账号/开关模型时的「没有响应」（action 超时）问题，并新增模型倍率显示开关（默认关闭，模型选择器不显示倍率）。不上插件商店，仅供本地使用。",
+  "author": "zft1145",
+  "license": "MIT",
+  "homepage": "https://github.com/zft1145/dsh-go-workbuddy-affiliated",
+  "keywords": [
+    "dsh-plugin",
+    "dsh-go",
+    "workbuddy",
+    "codebuddy",
+    "credits",
+    "checkin",
+    "今日消耗",
+    "账号池",
+    "状态条轮播"
+  ],
+  "files": [
+    "lib",
+    "bridge",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-UPSTREAM",
+    "THIRD_PARTY_NOTICES"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  }
+}
